@@ -34,7 +34,7 @@ export const AdminLayout: React.FC = () => {
 
   useEffect(() => {
     // Check auth
-    const token = localStorage.getItem("ahmad_admin_token");
+   const token = localStorage.getItem("ahmad_admin_token") || localStorage.getItem("ahmed_admin_token");
     if (!token) {
       navigate("/admin/login");
       return;
